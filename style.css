@@ -136,7 +136,6 @@ img { max-width: 100%; display: block; }
   min-height: 48px;
 }
 
-
 .button-secondary {
   background: var(--surface);
 }
