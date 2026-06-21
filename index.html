@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Mariia Selina | Portfolio</title>
+  <meta name="description" content="Cute-tech portfolio website for job search." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="#top" aria-label="Homepage">
+        <span class="brand-mark">✦</span>
+        <span class="brand-text">mariiaselina.dev</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-button" href="cv.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+          <span aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Physics • Data • Simulation</p>
+          <h1>Hi, I’m <span class="accent">Mariia Selina</span> — I build careful, technical things.</h1>
+          <p class="hero-text">
+            I’m a physics PhD candidate working across detector characterization, semiconductor simulation,
+            data analysis, and scientific software. I’m looking for roles where strong quantitative thinking
+            and practical engineering both matter.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">See projects</a>
+            <a class="button button-secondary" href="mailto:selindra@zohomail.eu">Email me</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick profile">
+          <div class="orb"></div>
+          <p class="card-label">Currently interested in</p>
+          <ul class="pill-list" role="list">
+            <li>Quant roles</li>
+            <li>Detector R&amp;D</li>
+            <li>Scientific software</li>
+            <li>Data-intensive engineering</li>
+          </ul>
+          <div class="mini-note">
+            <span class="mini-dot"></span>
+            Based in the Netherlands
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container narrow">
+        <p class="section-tag">About</p>
+        <h2>A neat little home for my work.</h2>
+        <p>
+          My background is in experimental and computational physics, with hands-on work in sensor testing,
+          TCAD device simulations, Monte Carlo frameworks, and data workflows in Python and C++.
+          I like building systems that are accurate, reproducible, and useful.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-tag">Projects</p>
+            <h2>Selected work</h2>
+          </div>
+          <p class="section-note">Replace these cards with your real best 3 projects.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-type">Detector characterization</p>
+            <h3>CMOS sensor testing and validation</h3>
+            <p>
+              Electrical characterization, bias scans, and performance studies to understand operating behavior
+              and validate device performance.
+            </p>
+            <a href="#contact">Ask me about this →</a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Simulation</p>
+            <h3>Semiconductor device modeling</h3>
+            <p>
+              TCAD-based simulation work focused on transport physics, device behavior, and comparison with
+              experimental results.
+            </p>
+            <a href="#contact">Ask me about this →</a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Scientific software</p>
+            <h3>Data analysis and Monte Carlo workflows</h3>
+            <p>
+              Python/C++ pipelines for simulation studies, analysis, and reproducible research workflows.
+            </p>
+            <a href="#contact">Ask me about this →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-box">
+        <div>
+          <p class="section-tag">Contact</p>
+          <h2>Let’s connect.</h2>
+        </div>
+        <div class="contact-links">
+          <a class="button button-primary" href="mailto:selindra@zohomail.eu">Email</a>
+          <a class="button button-secondary" href="https://github.com/selindra" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/selindra" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+<script>
+(function(){
+  const root = document.documentElement;
+  const toggle = document.querySelector('[data-theme-toggle]');
+  let theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  root.setAttribute('data-theme', theme);
+  const icon = () => toggle.querySelector('span').textContent = theme === 'dark' ? '☀' : '☾';
+  icon();
+  toggle.addEventListener('click', () => {
+    theme = theme === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', theme);
+    icon();
+  });
+})();
+</script>
+</html>
