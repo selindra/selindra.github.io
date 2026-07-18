@@ -129,6 +129,10 @@ img { max-width: 100%; display: block; }
   border-color: var(--primary);
 }
 
+.site-nav a.nav-button {
+  color: #fff;
+}
+
 .nav-button {
   padding: 14px 36px;
   font-size: 1.05rem;
@@ -217,6 +221,32 @@ h3 {
   margin-top: 28px;
 }
 
+.role-switch {
+  display: inline-flex;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+}
+
+.role-switch-button {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.role-switch-button.is-active {
+  background: var(--primary);
+  color: #fff;
+}
+
 .hero-card,
 .project-card,
 .contact-box {
@@ -287,7 +317,7 @@ h3 {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 18px;
 }
 
@@ -356,4 +386,10 @@ h3 {
   margin-top: 16px;
   color: var(--primary-dark);
   font-weight: 700;
+}
+
+.highlight-list {
+  margin: 16px 0 0;
+  padding-left: 1.2rem;
+  color: var(--muted);
 }
