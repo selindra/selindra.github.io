@@ -36,21 +36,13 @@
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Physics • Data • Simulation</p>
-          <h1>IN DEVELOPMENT</h1>
+          <p class="eyebrow">Physics • Data Science • Simulation</p>
           <h1>Hi, I’m <span class="accent">Mariia Selina</span> — I enjoy technical things.</h1>
-          <p class="hero-text" data-role-content="quant">
-            Quant-focused profile: I apply statistical modeling, simulation, and large-scale data pipelines to
-            convert noisy experimental signals into robust, decision-ready metrics.
+          <p class="hero-text">
+            I’m a physics PhD candidate working across sensor characterization, semiconductor simulation,
+            data science, and scientific software. I’m focused on quantitative and semiconductor roles where
+            strong modeling, experimentation, and engineering execution all matter.
           </p>
-          <p class="hero-text" data-role-content="semiconductor">
-            Semiconductor-focused profile: I work across device characterization, TCAD/Monte Carlo simulation,
-            and lab validation to improve pixel-sensor performance in real operating conditions.
-          </p>
-          <div class="role-switch" role="group" aria-label="Select job focus">
-            <button class="role-switch-button is-active" type="button" data-role-toggle="quant" aria-pressed="true">Quant view</button>
-            <button class="role-switch-button" type="button" data-role-toggle="semiconductor" aria-pressed="false">Semiconductor view</button>
-          </div>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">See projects</a>
             <a class="button button-secondary" href="mailto:selindra@zohomail.eu">Email me</a>
@@ -60,13 +52,10 @@
         <aside class="hero-card" aria-label="Quick profile">
           <div class="orb"></div>
           <p class="card-label">Currently interested in</p>
-          <ul class="pill-list" role="list" data-role-content="quant">
+          <ul class="pill-list" role="list">
             <li>Quantitative research</li>
-            <li>Data analytics roles</li>
-          </ul>
-          <ul class="pill-list" role="list" data-role-content="semiconductor">
             <li>Semiconductor scientist roles</li>
-            <li>Sensor characterization &amp; simulation</li>
+            <li>Data science roles</li>
           </ul>
           <div class="mini-note">
             <span class="mini-dot"></span>
@@ -80,26 +69,16 @@
       <div class="container narrow">
         <p class="section-tag">About</p>
         <h2>A neat little home for my work.</h2>
-        <p data-role-content="quant">
-          I build quantitative workflows for high-volume scientific data, combining Python pipelines,
-          ML-assisted optimization, and uncertainty-aware interpretation to support clear technical decisions.
-        </p>
-        <p data-role-content="semiconductor">
+        <p>
           My background is in experimental and computational physics, with hands-on work in sensor testing,
-          TCAD device modeling, Monte Carlo simulations, and data workflows in Python and C++. I like building
-          systems that are accurate, reproducible, and useful.
+          TCAD device modeling, Monte Carlo simulations, and data science workflows in Python and C++.
+          I like building systems that are accurate, reproducible, and useful.
         </p>
-        <ul class="highlight-list" data-role-content="quant">
+        <ul class="highlight-list">
           <li>Designed ML-based threshold optimization across large MOST bias spaces and validated predictions in lab conditions.</li>
           <li>Built parquet/ROOT analytics pipelines for high-statistics waveform timing studies.</li>
-          <li>Delivered reproducible Python/Linux workflows for parameter sweeps, report generation, and model-to-data validation.</li>
-          <li>Strong applied-statistics mindset from detector efficiency estimation and simulation calibration.</li>
-        </ul>
-        <ul class="highlight-list" data-role-content="semiconductor">
+          <li>Delivered reproducible Python/Linux workflows for parameter sweeps, report generation, and simulation-to-data validation.</li>
           <li>Published in JINST and NIM A on MOST characterization and pixel-sensor performance.</li>
-          <li>Presented results at international conferences (including Pixel2024 speaker).</li>
-          <li>Built lab setups end-to-end and collaborated closely with technicians for stable operation.</li>
-          <li>Contributed C++ modules to Corryvreckan and developed scalable Python/Linux analysis pipelines.</li>
         </ul>
       </div>
     </section>
@@ -109,7 +88,7 @@
         <div class="section-head">
           <div>
             <p class="section-tag">Projects</p>
-            <h2>Selected work</h2>
+            <h2>Two key projects</h2>
           </div>
         </div>
 
@@ -118,94 +97,54 @@
             <p class="project-type">Detector characterization</p>
             <h3>MOST sensor characterization and optimization</h3>
             <p>
-              Lab characterization, FPGA/readout checks, test-beam campaigns, and ML-driven bias optimization
-              for stitched CMOS MOST sensors.
+              I led full-cycle characterization of stitched CMOS monolithic pixel sensors (MOST): setting up lab
+              infrastructure, writing measurement and analysis code, checking readout/FPGA workflows, taking data,
+              and validating performance across operating conditions.
             </p>
-            <p data-role-content="quant">
-              Quant angle: parameter-space optimization, detector efficiency estimation, and robust data quality checks under time constraints.
+            <p>
+              The work included electrical/transient scans, leakage and breakdown studies, and practical biasing
+              optimization under real constraints. Because the bias parameter space was large, I implemented ML
+              models to predict optimal threshold settings from existing data, then tested those predictions in
+              real measurement conditions.
             </p>
-            <p data-role-content="semiconductor">
-              Semiconductor angle: end-to-end electrical/transient validation, operating-point stability, and integration of a novel sensor in beam tests.
+            <p>
+              During test-beam campaigns, the sensor was operated in field-like conditions with limited beam time.
+              I then processed large datasets and estimated detector efficiency by reconstructing particle tracks in
+              <a href="https://gitlab.cern.ch/corryvreckan/corryvreckan" target="_blank" rel="noopener noreferrer">Corryvreckan</a> (C++),
+              including contributing custom modules for this new MOST sensor integration.
             </p>
-            <a href="#project-most">View more →</a>
+            <p>
+              Project and papers:
+              <a href="https://github.com/selindra/ml_for_threshold" target="_blank" rel="noopener noreferrer">github.com/selindra/ml_for_threshold</a><br />
+              <a href="https://doi.org/10.1088/1748-0221/2024/07/C07032" target="_blank" rel="noopener noreferrer">doi.org/10.1088/1748-0221/2024/07/C07032</a><br />
+              <a href="https://doi.org/10.1016/j.nima.2024.170034" target="_blank" rel="noopener noreferrer">doi.org/10.1016/j.nima.2024.170034</a>
+            </p>
           </article>
 
           <article class="project-card">
             <p class="project-type">Simulation</p>
             <h3>MAPS simulation and timing optimization</h3>
             <p>
-              TCAD + Allpix2 simulation chain, large-scale waveform analysis in parquet pipelines, and pixel
-              geometry redesign for improved timing resolution.
+              I developed an end-to-end simulation and analysis workflow for MAPS detectors: from TCAD
+              finite-element device simulation of a single pixel (doping, electric fields, electrostatic potential)
+              to <a href="https://allpix-squared.docs.cern.ch" target="_blank" rel="noopener noreferrer">Allpix2 Monte Carlo</a>
+              charge-transport studies with high statistics.
             </p>
-            <p data-role-content="quant">
-              Quant angle: high-statistics Monte Carlo calibration, straggling-aware analysis, and performance-driven model tuning.
+            <p>
+              Since ionizing particles deposit different charge event-by-event (straggling behavior), I built a
+              full parquet-based pipeline to compute timing properties from large sets of ROOT-exported waveforms.
+              I then optimized simulation parameters to match experimental behavior and designed a new pixel geometry.
             </p>
-            <p data-role-content="semiconductor">
-              Semiconductor angle: FEM/TCAD field modeling to new pixel geometry design with 40% better timing resolution.
+            <p>
+              Result: improved timing resolution by about 40% versus previous geometries, supporting low-power MAPS
+              use not only for tracking but also for timing applications.
             </p>
-            <a href="#project-maps">View more →</a>
+            <p>
+              Project link:
+              <a href="https://github.com/selindra/parquet_pipeline" target="_blank" rel="noopener noreferrer">github.com/selindra/parquet_pipeline</a>
+            </p>
           </article>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="project-most">
-      <div class="container narrow detail-card">
-        <p class="section-tag">Project detail</p>
-        <h2>MOST sensor characterization and optimization</h2>
-        <p>
-          I led full-cycle characterization of stitched CMOS monolithic pixel sensors (MOST): setting up lab
-          infrastructure, writing measurement and analysis code, checking readout/FPGA workflows, taking data,
-          and validating performance across operating conditions.
-        </p>
-        <p>
-          The work included electrical/transient scans, leakage and breakdown studies, and practical biasing
-          optimization under real constraints. Because the bias parameter space was large, I implemented ML
-          models to predict optimal threshold settings from existing data, then tested those predictions in
-          real measurement conditions.
-        </p>
-        <p>
-          During test-beam campaigns, the sensor was operated in field-like conditions with limited beam time.
-          I then processed large datasets and estimated detector efficiency by reconstructing particle tracks
-          in <a href="https://gitlab.cern.ch/corryvreckan/corryvreckan" target="_blank" rel="noopener noreferrer">Corryvreckan</a> (C++),
-          including contributing custom modules for this new MOST sensor integration.
-        </p>
-        <p>
-          Related work:
-          <a href="https://github.com/selindra/ml_for_threshold" target="_blank" rel="noopener noreferrer">ML threshold optimization project</a>
-          •
-          <a href="https://doi.org/10.1088/1748-0221/2024/07/C07032" target="_blank" rel="noopener noreferrer">Published paper (JINST 2024)</a>
-          •
-          <a href="https://doi.org/10.1016/j.nima.2024.170034" target="_blank" rel="noopener noreferrer">Characterization paper (NIM A 2024)</a>
-        </p>
-        <a class="detail-link" href="#projects">← Back to selected projects</a>
-      </div>
-    </section>
-
-    <section class="section" id="project-maps">
-      <div class="container narrow detail-card">
-        <p class="section-tag">Project detail</p>
-        <h2>MAPS simulation and timing optimization</h2>
-        <p>
-          I developed an end-to-end simulation and analysis workflow for MAPS detectors: from TCAD
-          finite-element device simulation of a single pixel (doping, electric fields, electrostatic potential)
-          to <a href="https://allpix-squared.docs.cern.ch" target="_blank" rel="noopener noreferrer">Allpix2 Monte Carlo</a>
-          charge-transport studies with high statistics.
-        </p>
-        <p>
-          Since ionizing particles deposit different charge event-by-event (straggling behavior), I built a
-          full parquet-based pipeline to compute timing properties from large sets of ROOT-exported waveforms.
-          I then optimized simulation parameters to match experimental behavior and designed a new pixel geometry.
-        </p>
-        <p>
-          Result: improved timing resolution by about 40% versus previous geometries, supporting low-power MAPS
-          use not only for tracking but also for timing applications.
-        </p>
-        <p>
-          Related work:
-          <a href="https://github.com/selindra/parquet_pipeline" target="_blank" rel="noopener noreferrer">Parquet timing pipeline</a>
-        </p>
-        <a class="detail-link" href="#projects">← Back to selected projects</a>
       </div>
     </section>
 
@@ -213,18 +152,12 @@
       <div class="container narrow detail-card">
         <p class="section-tag">CV</p>
         <h2>Role-specific CVs</h2>
-        <p data-role-content="quant">
-          Use the quantitative CV for quant research, quantitative analyst, and data analytics applications.
-        </p>
-        <p data-role-content="semiconductor">
-          Use the semiconductor CV for detector R&amp;D, semiconductor scientist, and sensor-physics applications.
-        </p>
         <p>
           I keep separate CV versions for different job tracks. Replace these files with your latest PDFs when ready.
         </p>
         <div class="contact-links">
-          <a class="button button-secondary" href="cv_quant.pdf" target="_blank" rel="noopener noreferrer" data-cv-link="quant">Quantitative CV</a>
-          <a class="button button-secondary" href="cv_semiconductor.pdf" target="_blank" rel="noopener noreferrer" data-cv-link="semiconductor">Semiconductor CV</a>
+          <a class="button button-secondary" href="cv_quant.pdf" target="_blank" rel="noopener noreferrer">Quantitative CV</a>
+          <a class="button button-secondary" href="cv_semiconductor.pdf" target="_blank" rel="noopener noreferrer">Semiconductor CV</a>
         </div>
       </div>
     </section>
@@ -248,29 +181,7 @@
 (function(){
   const root = document.documentElement;
   const toggle = document.querySelector('[data-theme-toggle]');
-  const roleButtons = Array.from(document.querySelectorAll('[data-role-toggle]'));
-  const roleContent = Array.from(document.querySelectorAll('[data-role-content]'));
-  const cvLinks = Array.from(document.querySelectorAll('[data-cv-link]'));
   let theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-  let activeRole = 'quant';
-
-  const setRole = (role) => {
-    activeRole = role;
-    root.setAttribute('data-role-view', role);
-    roleButtons.forEach((button) => {
-      const isActive = button.dataset.roleToggle === role;
-      button.classList.toggle('is-active', isActive);
-      button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-    });
-    roleContent.forEach((element) => {
-      element.hidden = element.dataset.roleContent !== role;
-    });
-    cvLinks.forEach((link) => {
-      const isActive = link.dataset.cvLink === role;
-      link.classList.toggle('button-primary', isActive);
-      link.classList.toggle('button-secondary', !isActive);
-    });
-  };
 
   root.setAttribute('data-theme', theme);
   const icon = () => toggle.querySelector('span').textContent = theme === 'dark' ? '☀' : '☾';
@@ -280,10 +191,6 @@
     root.setAttribute('data-theme', theme);
     icon();
   });
-  roleButtons.forEach((button) => {
-    button.addEventListener('click', () => setRole(button.dataset.roleToggle));
-  });
-  setRole(activeRole);
 })();
 </script>
 </html>
